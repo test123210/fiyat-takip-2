@@ -14,7 +14,7 @@
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:37:58+00:00",
-      "son_kontrol": "2026-12-18T03:10:03+00:00",
+      "son_kontrol": "2026-12-18T03:14:26+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -28,14 +28,14 @@
       "url": "https://www.superstep.com.tr/urun/lacoste-ag-lt-evo-erkek-beyaz-sneaker/752sma0071-3/",
       "baslik": "Lacoste AG-LT Evo Erkek Beyaz Sneaker",
       "para": "TRY",
-      "fiyat": 7490.0,
+      "fiyat": 5617.0,
       "ilk_fiyat": 7490.0,
       "en_dusuk": 5617.0,
       "stokta": true,
       "hedef": null,
       "hedef_bildirildi": false,
       "eklendi": "2026-11-24T11:38:00+00:00",
-      "son_kontrol": "2026-12-18T03:10:04+00:00",
+      "son_kontrol": "2026-12-18T03:14:27+00:00",
       "hata_sayisi": 0,
       "gecmis": [
         [
@@ -57,6 +57,10 @@
         [
           "2026-12-18T03:10:04+00:00",
           7490.0
+        ],
+        [
+          "2026-12-18T03:14:27+00:00",
+          5617.0
         ]
       ]
     }
